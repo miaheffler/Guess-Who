@@ -2,7 +2,7 @@
     {
         "id": 1,
         "name": "Abbey Bominable",
-        "image": "/images/ever-after-high/abbey.jpeg",
+        "image": "/images/monster-high/abbey.jpeg",
         "hairColor": ["white, blue, purple, pink"],
         "eyeColor": "purple",
         "accessories": ["necklace, earrings"],
@@ -11,7 +11,7 @@
     {
         "id": 2,
         "name": "Clawdeen Wolf",
-        "image": "/images/ever-after-high/clawdeen.jpeg",
+        "image": "/images/monster-high/clawdeen.jpeg",
         "hairColor": "brown",
         "eyeColor": "yellow",
         "accessories": ["necklace, earrings"],
@@ -20,7 +20,7 @@
     {
         "id": 3,
         "name": "Cleo de Nile",
-        "image": "/images/ever-after-high/cleo.jpeg",
+        "image": "/images/monster-high/cleo.jpeg",
         "hairColor": ["black, brown, gold"],
         "eyeColor": "blue",
         "accessories": ["headband, earrings"],
@@ -29,7 +29,7 @@
     {
         "id": 4,
         "name": "Deuce Gorgon",
-        "image": "/images/ever-after-high/deuce.jpeg",
+        "image": "/images/monster-high/deuce.jpeg",
         "hairColor": "green",
         "eyeColor": "green",
         "accessories": ["glasses, necklace"],
@@ -38,7 +38,7 @@
     {
         "id": 5,
         "name": "Draculaura",
-        "image": "/images/ever-after-high/draculaura.jpeg",
+        "image": "/images/monster-high/draculaura.jpeg",
         "hairColor": ["pink, black"],
         "eyeColor": "purple",
         "accessories": ["earrings"],
@@ -47,7 +47,7 @@
     {
         "id": 6,
         "name": "Frankie Stein",
-        "image": "/images/ever-after-high/frankie.jpeg",
+        "image": "/images/monster-high/frankie.jpeg",
         "hairColor": ["white, black"],
         "eyeColor": ["blue, green"],
         "accessories": ["tie, earrings"],
@@ -56,7 +56,7 @@
     {
         "id": 7,
         "name": "Ghoulia Yelps",
-        "image": "/images/ever-after-high/ghoulia.jpeg",
+        "image": "/images/monster-high/ghoulia.jpeg",
         "hairColor": "blue",
         "eyeColor": "blue",
         "accessories": ["glasses, earrings, necklace, headband"],
@@ -65,7 +65,7 @@
     {
         "id": 8,
         "name": "Lagoona Blue",
-        "image": "/images/ever-after-high/lagoona.jpeg",
+        "image": "/images/monster-high/lagoona.jpeg",
         "hairColor": ["blue, blonde"],
         "eyeColor": "green",
         "accessories": ["necklace, hood"],
@@ -74,7 +74,7 @@
     {
         "id": 9,
         "name": "Catty Noir",
-        "image": "/images/ever-after-high/catty.jpeg",
+        "image": "/images/monster-high/catty.jpeg",
         "hairColor": "pink",
         "eyeColor": "pink",
         "accessories": ["necklace, earrings"],
@@ -83,7 +83,7 @@
     {
         "id": 10,
         "name": "Clawd Wolf",
-        "image": "/images/ever-after-high/clawd.jpeg",
+        "image": "/images/monster-high/clawd.jpeg",
         "hairColor": "brown",
         "eyeColor": "yellow",
         "accessories": ["earrings"],
@@ -92,7 +92,7 @@
     {
         "id": 11,
         "name": "Gigi Grant",
-        "image": "/images/ever-after-high/gigi.jpeg",
+        "image": "/images/monster-high/gigi.jpeg",
         "hairColor": ["pink, gold"],
         "eyeColor": "green",
         "accessories": ["earrings"],
@@ -101,7 +101,7 @@
     {
         "id": 12,
         "name": "Gil Webber",
-        "image": "/images/ever-after-high/gil.jpeg",
+        "image": "/images/monster-high/gil.jpeg",
         "hairColor": "blue",
         "eyeColor": "white",
         "accessories": ["tank"],
@@ -110,7 +110,7 @@
     {
         "id": 13,
         "name": "Heath Burns",
-        "image": "/images/ever-after-high/heath.jpeg",
+        "image": "/images/monster-high/heath.jpeg",
         "hairColor": ["red, orange"],
         "eyeColor": "red",
         "accessories": [],
@@ -119,7 +119,7 @@
     {
         "id": 14,
         "name": "Holt Hyde",
-        "image": "/images/ever-after-high/holt.jpeg",
+        "image": "/images/monster-high/holt.jpeg",
         "hairColor": ["red, orange"],
         "eyeColor": "orange",
         "accessories": ["headphones"],
@@ -128,7 +128,7 @@
     {
         "id": 15,
         "name": "Howleen Wolf",
-        "image": "/images/ever-after-high/howleen.jpeg",
+        "image": "/images/monster-high/howleen.jpeg",
         "hairColor": "orange",
         "eyeColor": "orange",
         "accessories": ["necklace, earrings"],
@@ -137,7 +137,7 @@
     {
         "id": 16,
         "name": "Jackson Jekyll",
-        "image": "/images/ever-after-high/jackson.jpeg",
+        "image": "/images/monster-high/jackson.jpeg",
         "hairColor": ["black, yellow"],
         "eyeColor": "blue",
         "accessories": ["glasses, bowtie"],
@@ -146,7 +146,7 @@
     {
         "id": 17,
         "name": "Jinafire Long",
-        "image": "/images/ever-after-high/jinafire.jpeg",
+        "image": "/images/monster-high/jinafire.jpeg",
         "hairColor": ["green, black"],
         "eyeColor": "green",
         "accessories": ["hairpin, earrings"],
@@ -155,7 +155,7 @@
     {
         "id": 18,
         "name": "Johnny Spirit",
-        "image": "/images/ever-after-high/johnny.jpeg",
+        "image": "/images/monster-high/johnny.jpeg",
         "hairColor": ["blue, black"],
         "eyeColor": "blue",
         "accessories": [],
@@ -164,7 +164,7 @@
     {
         "id": 19,
         "name": "Operetta",
-        "image": "/images/ever-after-high/operetta.jpeg",
+        "image": "/images/monster-high/operetta.jpeg",
         "hairColor": ["red, black"],
         "eyeColor": "purple",
         "accessories": ["masquerade mask, earrings"],
@@ -173,7 +173,7 @@
     {
         "id": 20,
         "name": "Robecca Steam",
-        "image": "/images/ever-after-high/robecca.jpeg",
+        "image": "/images/monster-high/robecca.jpeg",
         "hairColor": ["blue, black"],
         "eyeColor": "purple",
         "accessories": ["goggles, earrings"],
@@ -182,7 +182,7 @@
     {
         "id": 21,
         "name": "Rochelle Goyle",
-        "image": "/images/ever-after-high/rochelle.jpeg",
+        "image": "/images/monster-high/rochelle.jpeg",
         "hairColor": ["pink, blue"],
         "eyeColor": "pink",
         "accessories": ["necklace, earrings, headband"],
@@ -191,7 +191,7 @@
     {
         "id": 22,
         "name": "Spectra Vondergeist",
-        "image": "/images/ever-after-high/spectra.jpeg",
+        "image": "/images/monster-high/spectra.jpeg",
         "hairColor": ["purple, pink"],
         "eyeColor": "white",
         "accessories": ["necklace, earrings"],
@@ -200,7 +200,7 @@
     {
         "id": 23,
         "name": "Toralei Stripe",
-        "image": "/images/ever-after-high/toralei.jpeg",
+        "image": "/images/monster-high/toralei.jpeg",
         "hairColor": ["red, orange, black"],
         "eyeColor": "green",
         "accessories": ["bandana, earrings"],
@@ -209,7 +209,7 @@
     {
         "id": 24,
         "name": "Twyla Boogeyman",
-        "image": "/images/ever-after-high/twyla.jpeg",
+        "image": "/images/monster-high/twyla.jpeg",
         "hairColor": ["purple, green, blue"],
         "eyeColor": "purple",
         "accessories": [],
@@ -218,7 +218,7 @@
     {
         "id": 25,
         "name": "Venus McFlytrap",
-        "image": "/images/ever-after-high/venus.jpeg",
+        "image": "/images/monster-high/venus.jpeg",
         "hairColor": ["green, pink"],
         "eyeColor": "blue",
         "accessories": ["necklace"],
