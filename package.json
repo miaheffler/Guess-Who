@@ -1,0 +1,25 @@
+{
+  "name": "guesswho",
+  "version": "1.0.0",
+  "description": "Guess Who Game created by Mia Heffler",
+  "main": "package.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/miaheffler/GuessWho.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/miaheffler/GuessWho/issues"
+  },
+  "homepage": "https://github.com/miaheffler/GuessWho#readme",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}

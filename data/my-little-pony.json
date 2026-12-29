@@ -1,0 +1,162 @@
+[
+    {
+        "id": 1,
+        "name": "Twilight Sparkle",
+        "image": "/images/ever-after-high/twilight.jpeg",
+        "hairColor": ["blue, purple, pink"],
+        "eyeColor": "purple",
+        "ponyType": "alicorn"
+    },
+    {
+        "id": 2,
+        "name": "Pinkie Pie",
+        "image": "/images/ever-after-high/pinkie.jpeg",
+        "hairColor": "pink",
+        "eyeColor": "blue",
+        "ponyType": "earth"
+    },
+    {
+        "id": 3,
+        "name": "Fluttershy",
+        "image": "/images/ever-after-high/fluttershy.jpeg",
+        "hairColor": "pink",
+        "eyeColor": "blue",
+        "ponyType": "pegasus"
+    },
+    {
+        "id": 4,
+        "name": "Rainbow Dash",
+        "image": "/images/ever-after-high/rainbow.jpeg",
+        "hairColor": ["red, orange, yellow, green, blue, purple"],
+        "eyeColor": "magenta",
+        "ponyType": "pegasus"
+    },
+    {
+        "id": 5,
+        "name": "Applejack",
+        "image": "/images/ever-after-high/applejack.jpeg",
+        "hairColor": "blonde",
+        "eyeColor": "green",
+        "ponyType": "earth"
+    },
+    {
+        "id": 6,
+        "name": "Rarity",
+        "image": "/images/ever-after-high/rarity.jpeg",
+        "hairColor": "purple",
+        "eyeColor": "blue",
+        "ponyType": "unicorn"
+    },
+    {
+        "id": 7,
+        "name": "Spike",
+        "image": "/images/ever-after-high/spike.jpeg",
+        "hairColor": "green",
+        "eyeColor": "green",
+        "ponytype": "dragon"
+    },
+    {
+        "id": 8,
+        "name": "Princess Celestia",
+        "image": "/images/ever-after-high/celestia.jpeg",
+        "hairColor": ["blue, green, purple"],
+        "eyeColor": "purple",
+        "ponyType": "alicorn"
+    },
+    {
+        "id": 9,
+        "name": "Princess Luna",
+        "image": "/images/ever-after-high/luna.jpeg",
+        "hairColor": "blue",
+        "eyeColor": "blue",
+        "ponyType": "alicorn"
+    },
+    {
+        "id": 10,
+        "name": "Princess Cadance",
+        "image": "/images/ever-after-high/cadance.jpeg",
+        "hairColor": ["pink, yellow, purple"],
+        "eyeColor": "purple",
+        "ponyType": "alicorn"
+    },
+    {
+        "id": 11,
+        "name": "Shining Armor",
+        "image": "/images/ever-after-high/armor.jpeg",
+        "hairColor": "blue",
+        "eyeColor": "blue",
+        "ponyType": "unicorn"
+    },
+    {
+        "id": 12,
+        "name": "Starlight Glimmer",
+        "image": "/images/ever-after-high/starlight.jpeg",
+        "hairColor": ["purple, teal"],
+        "eyeColor": "purple",
+        "ponyType": "unicorn"
+    },
+    {
+        "id": 13,
+        "name": "Sunset Shimmer",
+        "image": "/images/ever-after-high/sunset.jpeg",
+        "hairColor": ["red, yellow"],
+        "eyeColor": "cyan",
+        "ponyType": "unicorn"
+    },
+    {
+        "id": 14,
+        "name": "Discord",
+        "image": "/images/ever-after-high/discord.jpeg",
+        "hairColor": ["grey, brown"],
+        "eyeColor": "red",
+        "ponyType": "draconequus"
+    },
+    {
+        "id": 15,
+        "name": "Tirek",
+        "image": "/images/ever-after-high/tirek.jpeg",
+        "hairColor": ["black, red, white"],
+        "eyeColor": "yellow",
+        "ponyType": "centaur"
+    },
+    {
+        "id": 16,
+        "name": "Queen Chrysalis",
+        "image": "/images/ever-after-high/chrysalis.jpeg",
+        "hairColor": "teal",
+        "eyeColor": "green",
+        "ponyType": "changeling"
+    },
+    {
+        "id": 17,
+        "name": "Trixie Lulamoon",
+        "image": "/images/ever-after-high/trixie.jpeg",
+        "hairColor": "blue",
+        "eyeColor": "purple",
+        "ponyType": "unicorn"
+    },
+    {
+        "id": 18,
+        "name": "Applebloom",
+        "image": "/images/ever-after-high/applebloom.jpeg",
+        "hairColor": "red",
+        "eyeColor": "red",
+        "ponyType": "earth"
+    },
+    {
+        "id": 19,
+        "name": "Sweetiebelle",
+        "image": "/images/ever-after-high/sweetiebelle.jpeg",
+        "hairColor": ["pink, purple"],
+        "eyeColor": "green",
+        "ponyType": "unicorn"
+    },
+    {
+        "id": 20,
+        "name": "Scootaloo",
+        "image": "/images/ever-after-high/scootaloo.jpeg",
+        "hairColor": "purple",
+        "eyeColor": "purple",
+        "ponyType": "pegasus"
+    }
+]

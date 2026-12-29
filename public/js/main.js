@@ -1,10 +1,7 @@
-// Selects all character cards 
-const characterCards = document.querySelectorAll(".profile-card")
+const createGameButton = document.getElementById("create-game")
+const seriesSelect = document.getElementById("series-select")
 
-// If a character card is clicked, it toggles its elimnated class
-characterCards.forEach(card => {
-        card.addEventListener("click", () => {
-            card.classList.toggle("eliminated")
-        })
-    }
-)
+createGameButton.addEventListener("click", () => {
+    sessionStorage.setItem("selectedSeries", seriesSelect.value)
+    window.location.href = "game.html"
+})
