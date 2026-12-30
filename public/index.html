@@ -7,7 +7,7 @@
 
         <link rel="stylesheet" href="css/style.css">
     </head>
-    <body>
+    <body class="homepage">
         <header>
             <h1>Guess Who</h1>
 
@@ -26,10 +26,6 @@
             <hr>
 
             <div class="game-controls">
-                <button id="create-game">Create Game</button>
-
-                <button id="join-game">Join Game</button>
-
                 <label for="series-select">
                     Select the group of characters you would like to play with!
                 </label>
@@ -39,6 +35,13 @@
                     <option value="ever-after-high">Ever After High</option>
                     <option value="monster-high">Monster High</option>
                 </select>
+
+                <button id="create-game" disabled>Create Game</button>
+
+                <p class="join-divider">-- OR --</p>
+
+                <input id="join-code" type="text" placeholder="Enter Game Code!" maxlength="4">
+                <button id="join-game">Join Game</button>
             </div>
         </header>
         <footer>
