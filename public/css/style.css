@@ -1,4 +1,7 @@
-/* Main color palette */
+/* =========================================
+   1. COLOR PALETTE
+========================================= */
+
 :root {
     --turquoise: #20D5C5;
     --hot-pink: #FF4FA3;
@@ -9,13 +12,48 @@
     --white: #FFFFFF;
 }
 
-/* Overall page */
+
+/* =========================================
+   2. GENERAL PAGE STYLING
+========================================= */
+
 body {
     margin: 0;
     background-color: var(--icy-blue);
     color: var(--black);
     font-family: Arial, sans-serif;
 }
+
+main {
+    max-width: 1500px;
+    margin: 0 auto;
+    padding: 25px;
+}
+
+h1 {
+    color: var(--white);
+    text-align: center;
+    text-shadow: 2px 2px var(--turquoise);
+}
+
+hr {
+    border: none;
+    height: 5px;
+    background-color: var(--hot-pink);
+    margin: 25px 0;
+    width: 100%;
+    border-radius: 0;
+}
+
+:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+
+/* =========================================
+   3. HOMEPAGE LAYOUT
+========================================= */
 
 .homepage {
     min-height: 100vh;
@@ -36,14 +74,11 @@ body {
     padding: 0 20px;
 }
 
-/* Main heading */
-h1 {
-    color: var(--white);
-    text-align: center;
-    text-shadow: 2px 2px var(--turquoise);
-}
 
-/* Header */
+/* =========================================
+   4. HEADER
+========================================= */
+
 header {
     background-color: var(--black);
     padding: 20px;
@@ -51,60 +86,11 @@ header {
     position: relative;
 }
 
-hr {
-    border: none;
-    height: 5px;
-    background-color: var(--hot-pink);
-    margin: 25px 0;
-    width: 100%;
-    border-radius: 0;
-}
-
-/* Game buttons and collection dropdown */
-.game-controls {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 12px;
-    max-width: 400px;
-    margin: 0 auto;
-}
-
-/* Game mode selection */
-.game-mode {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 5px;
-    margin: 0;
-    padding: 20px;
-}
-
-.mode-buttons {
-    display: flex;
-    justify-content: center;
-    gap: 20px;
-}
-
-.game-mode h3 {
-    text-align: center;
-    color: var(--white);
-    margin-bottom: 5px;
-    font-size: 1rem;
-}
-
-.game-mode button {
-    min-width: 120px;
-}
-
-.game-content.offline-mode {
-    grid-template-columns: 1fr;
-}
-
 #game-code {
     position: absolute;
     left: 50%;
-    transform: translate(-50%, -50%);
     top: 50%;
+    transform: translate(-50%, -50%);
     color: var(--hot-pink);
     font-size: 24px;
     font-weight: bold;
@@ -115,44 +101,43 @@ hr {
     padding: 12px 18px;
 }
 
-#join-code {
-    padding: 10px;
-    border: 2px solid var(--turquoise);
-    border-radius: 10px;
-    font-size: 1rem;
-    text-align: center;
+
+/* =========================================
+   5. GAME MODE AND COLLECTION CONTROLS
+========================================= */
+
+.game-controls {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+    max-width: 400px;
+    margin: 0 auto;
 }
 
-.join-divider {
+.game-mode {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    margin: 0;
+    padding: 20px;
+}
+
+.game-mode h3 {
+    text-align: center;
     color: var(--white);
-    text-align: center;
-    font-weight: bold;
+    margin-bottom: 5px;
+    font-size: 1rem;
 }
 
-#join-game, #join-code, .join-divider {
-    display: none
+.mode-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
 }
 
-:disabled {
-    opacity: 0.5;
-    cursor: not-allowed;
-}
-
-/* Game buttons */
-button {
-    background-color: var(--turquoise);
-    color: var(--black);
-    border: 2px solid var(--white);
-    border-radius: 12px;
-    padding: 12px 18px;
-    font-weight: bold;
-    cursor: pointer;
-    box-shadow: 3px 3px 0 var(--hot-pink);
-}
-
-button:hover {
-    background-color: var(--hot-pink);
-    box-shadow: 3px 3px 0 var(--turquoise);
+.game-mode button {
+    min-width: 120px;
 }
 
 .game-mode button.selected {
@@ -162,7 +147,6 @@ button:hover {
     box-shadow: 3px 3px 0 var(--black);
 }
 
-/* Collection dropdown */
 .game-controls label {
     color: var(--white);
     text-align: center;
@@ -179,15 +163,77 @@ button:hover {
 }
 
 
+/* =========================================
+   6. JOIN GAME
+========================================= */
 
-/* Main page content */
-main {
-    max-width: 1500px;
-    margin: 0 auto;
-    padding: 25px;
+#join-code {
+    padding: 10px;
+    border: 2px solid var(--turquoise);
+    border-radius: 10px;
+    font-size: 1rem;
+    text-align: center;
+    text-transform: uppercase;
 }
 
-/* Mystery character section */
+.join-divider {
+    color: var(--white);
+    text-align: center;
+    font-weight: bold;
+}
+
+#join-game,
+#join-code,
+.join-divider {
+    display: none;
+}
+
+
+/* =========================================
+   7. BUTTONS
+========================================= */
+
+button {
+    background-color: var(--turquoise);
+    color: var(--black);
+    border: 2px solid var(--white);
+    border-radius: 12px;
+    padding: 12px 18px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 3px 3px 0 var(--hot-pink);
+}
+
+button:hover {
+    background-color: var(--hot-pink);
+    box-shadow: 3px 3px 0 var(--turquoise);
+}
+
+
+/* =========================================
+   8. TURN DISPLAY
+========================================= */
+
+#turn-message {
+    display: block;
+    width: fit-content;
+    margin: 20px auto;
+    padding: 12px 24px;
+    background-color: var(--turquoise);
+    color: var(--black);
+    border: 2px solid var(--white);
+    border-radius: 12px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-align: center;
+    box-shadow: 3px 3px 0 var(--hot-pink);
+}
+
+
+/* =========================================
+   9. MYSTERY CHARACTER
+========================================= */
+
 .my-character {
     background: linear-gradient(
         135deg,
@@ -203,7 +249,6 @@ main {
     margin: 0 auto 30px;
 }
 
-/* Character image */
 .my-character img {
     width: 180px;
     aspect-ratio: 1 / 1;
@@ -212,7 +257,11 @@ main {
     border-radius: 12px;
 }
 
-/* Board and interaction panel */
+
+/* =========================================
+   10. GAME BOARD AND LAYOUT
+========================================= */
+
 .game-content {
     display: grid;
     grid-template-columns: minmax(0, 3fr) minmax(260px, 1fr);
@@ -220,7 +269,10 @@ main {
     align-items: start;
 }
 
-/* Character board */
+.game-content.offline-mode {
+    grid-template-columns: 1fr;
+}
+
 .board {
     background-color: var(--white);
     border: 3px solid var(--black);
@@ -229,38 +281,39 @@ main {
     box-shadow: 5px 5px 0 var(--turquoise);
 }
 
-/* Character board heading */
 .board h2 {
     text-align: center;
     text-shadow: 2px 2px var(--hot-pink);
 }
 
-/* Character grid */
+
+/* =========================================
+   11. CHARACTER GRID AND CARDS
+========================================= */
+
 .characters {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
     gap: 18px;
 }
 
-/* Individual character card */
 .profile-card {
     cursor: pointer;
     transition: transform 0.2s;
     text-align: center;
+    perspective: 1000px;
 }
 
 .profile-card:hover {
     transform: translateY(-4px);
 }
 
-/* Character name */
 .character-name {
     color: var(--black);
     font-size: 1rem;
     margin-bottom: 8px;
 }
 
-/* Front and back card container */
 .card-inner {
     position: relative;
     width: 100%;
@@ -268,9 +321,10 @@ main {
     border: 3px solid var(--black);
     border-radius: 14px;
     box-shadow: 4px 4px 0 var(--hot-pink);
+    transform-style: preserve-3d;
+    transition: transform 0.6s;
 }
 
-/* Both sides of the card */
 .front-face,
 .back-face {
     position: absolute;
@@ -287,7 +341,6 @@ main {
     transform: rotateY(180deg);
 }
 
-/* Character images */
 .front-face img,
 .back-face img {
     width: 100%;
@@ -295,15 +348,21 @@ main {
     object-fit: cover;
 }
 
+.profile-card.eliminated .card-inner {
+    transform: rotateY(180deg);
+}
 
-/* Overall interaction sidebar */
+
+/* =========================================
+   12. GAME INTERACTION SIDEBAR
+========================================= */
+
 .game-interaction {
     display: flex;
     flex-direction: column;
     gap: 20px;
 }
 
-/* Question and guess panels */
 .question-area,
 .guess-area {
     background-color: var(--lavender);
@@ -313,13 +372,70 @@ main {
     box-shadow: 4px 4px 0 var(--hot-pink);
 }
 
-/* Interaction panel headings */
 .question-area h3,
 .guess-area h3 {
     text-align: center;
 }
 
-/* Guess input */
+
+/* =========================================
+   13. QUESTION HISTORY
+========================================= */
+
+.question-history {
+    white-space: pre-line;
+}
+
+.question-entry {
+    background-color: var(--white);
+    border: 2px solid var(--turquoise);
+    border-radius: 12px;
+    padding: 12px;
+    margin-bottom: 12px;
+}
+
+.player-label {
+    font-weight: bold;
+    margin: 0 0 5px;
+}
+
+.question-label {
+    margin: 5px 0;
+}
+
+.answer-label {
+    font-weight: bold;
+}
+
+
+/* =========================================
+   14. QUESTION INPUT
+========================================= */
+
+.question-input-row {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.question-input-row input {
+    flex: 1;
+    min-width: 0;
+    box-sizing: border-box;
+    padding: 10px;
+    border: 2px solid var(--chrome);
+    border-radius: 8px;
+}
+
+.question-input-row button {
+    white-space: nowrap;
+}
+
+
+/* =========================================
+   15. GUESS INPUT AND BUTTON
+========================================= */
+
 .guess-area input {
     box-sizing: border-box;
     width: 100%;
@@ -346,6 +462,32 @@ main {
     transform: scale(1.04);
 }
 
+
+/* =========================================
+   16. ERROR MESSAGES
+========================================= */
+
+.error-message {
+    background-color: var(--hot-pink);
+    color: var(--black);
+    border: 2px solid var(--black);
+    border-radius: 10px;
+    padding: 10px;
+    margin-top: 10px;
+    font-weight: bold;
+    text-align: center;
+    box-shadow: 3px 3px 0 var(--turquoise);
+}
+
+.error-message:empty {
+    display: none;
+}
+
+
+/* =========================================
+   17. RESPONSIVE DESIGN
+========================================= */
+
 @media (max-width: 800px) {
     .game-content {
         grid-template-columns: 1fr;
@@ -365,17 +507,4 @@ main {
     .characters {
         grid-template-columns: repeat(2, 1fr);
     }
-}
-
-.profile-card {
-    perspective: 1000px;
-}
-
-.card-inner {
-    transform-style: preserve-3d;
-    transition: transform 0.6s;
-}
-
-.profile-card.eliminated .card-inner {
-    transform: rotateY(180deg);
 }

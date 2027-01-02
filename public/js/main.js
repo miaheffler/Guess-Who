@@ -6,6 +6,7 @@ const joinButton = document.getElementById("join-game")
 const joinCodeInput = document.getElementById("join-code")
 const joinDivider = document.querySelector(".join-divider")
 
+// Handles selecting offline gamemode
 offlineButton.addEventListener("click", () => {
     sessionStorage.setItem("gameMode", "offline")
     createGameButton.disabled = false
@@ -16,6 +17,7 @@ offlineButton.addEventListener("click", () => {
     joinDivider.style.display = "none"
 })
 
+// Handles selecting online gamemode
 onlineButton.addEventListener("click", () => {
     sessionStorage.setItem("gameMode", "online")
     createGameButton.disabled = false
@@ -26,6 +28,7 @@ onlineButton.addEventListener("click", () => {
     joinDivider.style.display = "block" 
 })
 
+// Handles creating a new game
 createGameButton.addEventListener("click", () => {
     sessionStorage.setItem("selectedSeries", seriesSelect.value)
     const gameMode = sessionStorage.getItem("gameMode")
@@ -53,6 +56,7 @@ createGameButton.addEventListener("click", () => {
     } 
 })
 
+// Handles joining an existing game
 joinButton.addEventListener("click", () => {
     const gameCode = joinCodeInput.value
 

@@ -10,7 +10,7 @@
     <body>
         <header>
             <button id="back-home">Back to Homepage</button>
-            
+
             <p id="game-code">Game Code:</p>
         </header>
         <main>
@@ -24,6 +24,9 @@
                     <p>Your opponent is trying to guess this character.</p>
                 </section>
                 <section class="game-content">
+
+                    <p id="turn-message"></p>
+
                     <section class="board">
                         <h2>Character Board</h2>
                         <div class="board-container">
@@ -35,6 +38,19 @@
                     <section class="game-interaction">
                         <div class="question-area">
                             <h3>Ask a Question:</h3>
+                            <div id="question-history">
+
+                            </div>
+                            <div class="question-input-row">
+                                <input
+                                    type="text"
+                                    id="question-input"
+                                    placeholder="Ask a question."
+                                >
+                                <button id="submit-question-button">Submit</button>
+                            </div>
+
+                            <p id="question-error-message" class="error-message"></p>
                         </div>
 
                         <div class="guess-area">
@@ -45,12 +61,13 @@
                                 placeholder="Enter a character's name"
                             >
                             <button id="guess-button">Guess!</button>
+                            <p id="guess-message" class="error-message"></p>
                         </div>
                     </section>
                 </section>
         </main>
         <footer>
-            <p>Created by Mia Heffler 2026</p>
+            <p>Created by Mia Heffler 2027</p>
         </footer>
         <script src="js/game.js"></script>
     </body>
